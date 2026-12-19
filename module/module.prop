@@ -1,0 +1,7 @@
+id=google_passkey_redirect
+name=Google Passkey Redirect
+version=v1.0
+versionCode=1
+author=DSH (lead)
+description=将凭据提供器与自动填充固定为 Google，并禁用小米密码箱的自动填充/凭据提供器组件；配合 HyperNative LSPosed 模块阻止手机管家回写。
+updateJson=https://raw.githubusercontent.com/INDEX1080/GooglePasskeyRedirect/main/update.json

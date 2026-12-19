@@ -1,0 +1,8 @@
+backups/
+dist/
+hypernative/*.apk
+hypernative/*.zip
+hypernative/source/
+__pycache__/
+*.pyc
+.DS_Store
